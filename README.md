@@ -5,6 +5,10 @@ gehört zum Repository [amr-autonomy-lab](https://github.com/unger-robotics/amr-
 Bis zum 26. Dezember 2026 hieß es `amr-projekt`. Diesen früheren
 Repository-Namen freihalten, damit GitHub alte Repository-Links weiterleitet.
 
+Die [Startadresse](https://unger-robotics.github.io/) führt zur AMR-Dokumentation.
+Die [robots.txt](https://unger-robotics.github.io/robots.txt) im Stammverzeichnis
+verweist auf die Sitemap der Dokumentation.
+
 ## Alte Lesezeichen erhalten
 
 GitHub Pages veröffentlicht den Inhalt von `main` aus dem Stammverzeichnis.
