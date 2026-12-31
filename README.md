@@ -30,3 +30,9 @@ Die [aktive Sitemap](https://unger-robotics.github.io/amr-autonomy-lab/sitemap.x
 gehört zur neuen Property. Sie enthält beim Umzug 30 URLs.
 Auch die fünf Seiten mit `noindex` bleiben über alte Lesezeichen erreichbar.
 [Prüfanleitung im Projekt](https://github.com/unger-robotics/amr-autonomy-lab/blob/main/docs/seo-setup-checklist.md)
+
+## Nutzungsrechte
+
+Für die Weiterleitungen gilt MIT, für eigene Erläuterungen CC BY 4.0. Die Google-Verifizierung ist ausgenommen.
+
+[Lizenz](LICENSE) · [Nutzungsrechte](docs/nutzungsrechte.md) · [Drittlizenzen und KI-Mitwirkung](DRITTLIZENZEN.md)
